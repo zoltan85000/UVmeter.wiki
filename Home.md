@@ -17,6 +17,8 @@ In the LCD screen I'displaying:
 * UV intensity (mW / cm ^ 2) instantaneous (displayed in blue)
 * UV intensity (mW / cm ^ 2) total from beggining (displayed in blue)
 * UV intensity (mW / cm ^ 2) per minutes (displayed in blue)
- what serves me as a basis for comparing UV exposures by lamp or outdoor or sun, or cloud ...
+
+
+what serves me as a basis for comparing UV exposures by lamp or outdoor or sun, or cloud ...
 
 Rolland Philippe - Vannes, France. 12/2018
