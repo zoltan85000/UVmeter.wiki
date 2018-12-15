@@ -13,10 +13,10 @@ I describe a simple tool and code to realize a UV meter. Based on
 The UV cell is fixed at the end of a flexible cable to be able to more easily make a measurement behind negative or positive film/rodoide.
 
 In the LCD screen I'displaying:
-* Date, MM, SS
-* UV intensity (mW / cm ^ 2) instantaneous
-* UV intensity (mW / cm ^ 2) total from beggining
-* UV intensity (mW / cm ^ 2) per minutes
+* Date, MM, SS ( displaying in yellow)
+* UV intensity (mW / cm ^ 2) instantaneous (displaying in blue)
+* UV intensity (mW / cm ^ 2) total from beggining (displaying in blue)
+* UV intensity (mW / cm ^ 2) per minutes (displaying in blue)
  what serves me as a basis for comparing UV exposures by lamp or outdoor or sun, or cloud ...
 
 Rolland Philippe - Vannes, France. 12/2018
