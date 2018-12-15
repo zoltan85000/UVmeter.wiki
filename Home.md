@@ -5,6 +5,7 @@ I describe a simple tool and code to realize a UV meter. Based on
 * RTC DS3231
 * screen SSD1306_128 * 64
 * UV cell MT8511
+* and : wires, holder battery, battery, case, etc...
 ![UVmeter - UVposemeter](http://prolland.free.fr/images/UVmeter_philippe_rolland_2018.JPG)
 
 The UV cell is fixed at the end of a flexible cable to be able to more easily make a measurement behind negative or positive film/rodoide.
