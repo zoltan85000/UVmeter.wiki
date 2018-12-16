@@ -21,4 +21,7 @@ In the LCD screen I'displaying:
 
 what serves me as a basis for comparing UV exposures by lamp or outdoor or sun, or cloud ...
 
+See 
+[http://fritzing.org/projects/uvmeter-for-old-photography-process](http://fritzing.org/projects/uvmeter-for-old-photography-process) for more details about Breadboard view, PCB, Materials,
+
 Rolland Philippe - Vannes, France. 12/2018
