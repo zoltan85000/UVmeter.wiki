@@ -24,7 +24,9 @@ what serves me as a basis for comparing UV exposures by lamp or outdoor or sun, 
 
 See 
 [http://fritzing.org/projects/uvmeter-for-old-photography-process](http://fritzing.org/projects/uvmeter-for-old-photography-process) for more details about Breadboard view, PCB, Materials, connexion.
+
 [Bill Of Materials](http://prolland.free.fr/UVmeter/UVmeter_v1.0_bom.html)
+
 [Fritzing file](http://prolland.free.fr/UVmeter/UVmeter_v1.0.fz)
 
 
