@@ -9,7 +9,7 @@ I describe a simple tool and code to realize a UV meter. Based on
 ![UVmeter - UVposemeter](http://prolland.free.fr/images/UVmeter_philippe_rolland_2018.JPG)
 ![UVmeter - UVposemeter](http://prolland.free.fr/images/UVmeter_philippe_rolland_2018_b.JPG)
 ![UVmeter - UVposemeter](http://prolland.free.fr/images/screen_uvmeter.jpg)
-![UVmeter - UVposemeter](http://prolland.free.fr/UVmeter/UVmeter_v1.0_bb.jpg)
+![UVmeter - UVposemeter](http://prolland.free.fr/UVmeter/UVmeter_BreadboardView1.0.jpg)
 
 The UV cell is fixed at the end of a flexible cable to be able to more easily make a measurement behind negative or positive film/rodoide.
 
